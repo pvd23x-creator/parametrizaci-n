@@ -1,0 +1,1 @@
+# parametrizaci-n
